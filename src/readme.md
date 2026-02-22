@@ -1,7 +1,7 @@
 # ValoriumX-Simulator
 
 > 🚀 **Current Status:**  
-> _The Visionary MVP Valorium X is currently in Phase 1 of its roadmap. Our primary objective is the mathematical validation and intensive simulation of our core innovation: the Cryptographic Interlocking Proof (CIP) coupled with the Quadrit data system. The goal of this phase is to produce a technical paper and an open-source simulator that prove the robustness of our consensus mechanism._
+> _The Visionary MVP Valorium X is currently in Phase 1 of its roadmap. This simulator explores novel consensus mechanisms and data encoding approaches for blockchain systems. The goal of this phase is to produce a technical paper and an open-source simulator that prove the robustness of our consensus mechanism._
 
 Valorium X is a bio-inspired blockchain simulator (“First Helix”) designed to explore innovative consensus models and cryptographic systems.
 

@@ -13,6 +13,8 @@
 # Contributors: Gemini
 # ==============================================================================
 
+# SIMULATION ONLY - This is a simplified model for testing purposes. Actual implementation differs significantly.
+
 import time
 import random
 import logging

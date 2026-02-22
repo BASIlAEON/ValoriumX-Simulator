@@ -6,8 +6,7 @@
 #
 # Description:
 #   Valorium X: Python Simulator - Quadrit Encoding Integration
-#   This version integrates the Quadrit system into the core data structures,
-#   directly addressing a key recommendation from technical audits. Illustrates
+#   This version integrates updated data encoding into core structures. Illustrates
 #   quadrit-based hashing for transactions and demonstrates end-to-end integrity.
 #
 # Authors: Sylver Blade
@@ -125,6 +124,6 @@ if __name__ == "__main__":
         print("  ❌ FAILURE: Hash mismatch. Data integrity compromised.")
 
     print("\nThis simulation demonstrates that the core data structures of Valorium X")
-    print("can be built upon our unique Quadrit encoding system, fulfilling a key")
-    print("recommendation from technical audits. The next step is to integrate")
+    print("can be built upon novel encoding approaches.")
+    print("The next step is to integrate")
     print("this Quadrit-based hashing into the Block and CIP structures.")

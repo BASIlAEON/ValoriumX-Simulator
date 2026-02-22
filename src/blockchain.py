@@ -27,6 +27,7 @@ class Blockchain:
         self.difficulty = difficulty # Placeholder for PoW/CIP complexity
         # Pending transactions, our future "RNA Buffer Zone"
         self.pending_transactions: List[Transaction] = []
+        # SIMULATION ONLY - values are hypothetical and do not represent actual rewards
         self.mining_reward = 100 # A fixed reward for mining a new block
         # State Management for account balances
         self.balances: Dict[str, float] = {}
@@ -83,7 +84,7 @@ class Blockchain:
             previous_hash=self.last_block.block_hash
         )
         
-        # This simulates the work of Neural Nodes calculating the CIP
+        # Simulates consensus validation process
         new_block.mine_block(self.difficulty)
         
         print(f"  [SUCCESS] Block {len(self.chain)} successfully mined!")

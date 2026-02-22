@@ -1,3 +1,6 @@
+# SIMULATION ONLY - ALL VALUES ARE HYPOTHETICAL SIMULATION DATA
+# They do not represent real tokens or financial instruments
+
 import sys
 import os
 

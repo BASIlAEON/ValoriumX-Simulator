@@ -13,6 +13,8 @@
 # Contributors: Gemini
 # ==============================================================================
 
+# SIMULATION ONLY - Simplified data structures for testing. Production implementation differs.
+
 import time
 import json
 from quadrits import hash_data, string_to_quadrits, quadrits_to_string, Quadrit
